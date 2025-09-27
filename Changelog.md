@@ -16,6 +16,9 @@
 	 * No 3D support
 	 * Has dynamic variables so it works in receivers (Like Audio linking stuff)
 	 * Get deleted once the player gets deleted
+ * Added Audio Boost (local)
+   * Creates new audio sources to further boost volume
+
 # Version 1.0
 
 * Added User override for the stream toggle on the VideoTexture
